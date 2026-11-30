@@ -1,0 +1,25 @@
+SHIPMENT DELAY POLICY
+
+1. Normal delivery:
+Shipments should be delivered within the promised delivery time.
+
+2. Delay warning:
+If a shipment is delayed for more than 24 hours, it must be monitored.
+
+3. Critical delay:
+If a shipment is delayed for more than 48 hours, it is considered a critical delay.
+
+4. Customer notification:
+The customer support team must review critical delays and notify the customer.
+
+5. Jira issue:
+For shipments delayed more than 48 hours, the support team should create a Jira issue.
+
+6. Human approval:
+A reviewer must approve the Jira issue before it is created.
+
+7. Shipment status:
+The system must check shipment status from the PostgreSQL database.
+
+8. Audit:
+Every approval and Jira issue creation must be recorded in the audit log.
